@@ -2,8 +2,6 @@
 ### `Name:Tyler Swedberg`
 ***
 
-## About Me:
-* 
-* 
-* 
+## Info Website:
+* http://cis-iis2.temple.edu/Fall2020/CIS3344_tuh36678/index.html
 ***
